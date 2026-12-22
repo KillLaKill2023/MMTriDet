@@ -1,0 +1,6 @@
+include LICENSE
+include requirements/*.txt
+recursive-include configs *.py
+recursive-include tools *.py *.sh
+recursive-include mmrotate/.mim/configs *.py
+recursive-include mmrotate/.mim/tools *.py *.sh
