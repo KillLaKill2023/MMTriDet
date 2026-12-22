@@ -1,0 +1,16 @@
+einops
+fvcore
+matplotlib
+mmcv==2.1.0
+mmdet==3.3.0
+mmengine==0.10.5
+numpy==1.26.4
+opencv-python
+pycocotools
+terminaltables
+timm>=0.9,<1.1
+torch==2.1.2
+torchvision==0.16.2
+triton==2.1.0; sys_platform == "linux" and platform_machine == "x86_64"
+six
+transformers>=4.49,<4.50
